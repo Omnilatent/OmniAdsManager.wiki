@@ -122,3 +122,9 @@ namespace Omnilatent.AdsMediation
 ```
 
 Place this script in the first scene of the game.
+
+This script will show an App Open ad when the game is resumed from background.
+
+When the ad is shown, if a banner ad is showing, it will remember the setting of the banner.
+
+When the ad is closed, the saved banner will be restored.
